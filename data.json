@@ -1,5 +1,5 @@
 {
-  "last_updated": "November 2026",
+  "last_updated": "December 2026",
   "rating": "4.7",
   "review_count": 23,
   "students": 86,
@@ -35,34 +35,28 @@
   ],
   "reviews": [
     {
+      "name": "Aalisha V.",
+      "text": "See what learners and parents say about their experience with UrbanPro teachers.",
+      "stars": 5,
+      "date": "01 Dec, 2026"
+    },
+    {
       "name": "Student",
-      "text": "Recent Reviews from Students",
+      "text": "See what learners and parents say about their experience with UrbanPro teachers.",
       "stars": 5,
       "date": ""
     },
     {
-      "name": "Student",
-      "text": "Tripti M., GwaliorReviewed by Sunita Dadoria for Class 8 Tuition",
+      "name": "Aparna Meghnath Hajirnis",
+      "text": "Aparna Meghnath Hajirnis",
       "stars": 5,
-      "date": ""
+      "date": "01 Dec, 2026"
     },
     {
-      "name": "Student",
-      "text": "Tripti M., GwaliorReviewed by Sunita Dadoria for Class 8 Tuition",
+      "name": "Aparna Meghnath Hajirnis",
+      "text": "Aparna Meghnath Hajirnis",
       "stars": 5,
-      "date": ""
-    },
-    {
-      "name": "Student",
-      "text": "Rashmi, PatnaReviewed by Renuka for Class 10 Tuition",
-      "stars": 5,
-      "date": ""
-    },
-    {
-      "name": "Student",
-      "text": "Arjun Srivastava, LucknowReviewed by Abhishek for Engineering Entrance Coaching",
-      "stars": 5,
-      "date": ""
+      "date": "01 Dec, 2026"
     }
   ],
   "awards": [
